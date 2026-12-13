@@ -117,7 +117,7 @@ Proposals are translated once, saved per template, source version and locale, an
 - **IndicTrans2 distilled 200M**: suggested in the brief, covers Malayalam and Hindi, MIT licensed. One model per direction is shared by both languages.
 - **Existing public INT8 ONNX export**: we did not fine-tune, convert or quantize anything, so there are no custom model artifacts. The export's own model card reports that INT8 output differs from FP32 on part of its fixtures.
 - **onnxruntime-web WASM (CPU)**: the same model code runs in the browser worker and in Node. The worker uses one thread because multi-threaded WASM hung there in testing.
-- **On top of the raw model**: domain-conditional source rewrites (English source only), placeholders for literal values, a check-and-retry step, warnings, and a with/without-context comparison. Measured effects are in the benchmarks. They are not an accuracy evaluation.
+- **On top of the raw model**: domain-conditional source rewrites (English source only), placeholders for literal values, a check-and-retry step, warnings, and a with/without-context comparison. Measured effects are in the benchmarks. They are not an accuracy evaluation; for a small chrF comparison see [Accuracy](docs/BENCHMARKS.md#accuracy).
 
 ## React Native, Android, iOS, Expo and Hermes path (untested)
 
@@ -160,7 +160,7 @@ Transitive dependencies (from the lockfiles) need review before redistribution:
 
 - Performance misses all the stretch targets on desktop: 0.7-1.8 s median per short message, 3-8 s per passage, 571 MB of runtime model files, about 1.5 GB peak incremental memory with both directions loaded ([details](docs/BENCHMARKS.md)).
 - The glossary rewrite can produce awkward or wrong wording (for example "solar string" becomes a doubled "solar" phrase in the T01 Malayalam output), and "125.4 kWh less than expected" lost its comparative meaning in that same output without any warning.
-- No native-speaker or reference-based quality evaluation. Outputs can be wrong, including safety instructions. Review before use.
+- No native-speaker evaluation. The only reference-based score is chrF on the 5 public passages, from a build before the latest fixes, where customized is below baseline in three of four directions ([Accuracy](docs/BENCHMARKS.md#accuracy)). Outputs can be wrong, including safety instructions. Review before use.
 - Checks are heuristic. A passing check does not show the meaning is correct, and warnings can be false alarms.
 - Domain context is a small set of regular-expression rewrites on English sources. It does nothing for Malayalam or Hindi sources, and there is no sewing domain.
 - Glossaries are JSON files; the UI has no glossary editor or protected-term input.
