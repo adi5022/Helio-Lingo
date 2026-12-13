@@ -2,7 +2,15 @@
 
 English <-> Malayalam and English <-> Hindi with IndicTrans2 distilled 200M (INT8 ONNX), running on the device in the browser. No translation API and no server-side inference.
 
-The app UI and `app/app.json` may still show the working name "Solar Translate".
+The app name is Helio Lingo. The Expo slug in `app/app.json` is still `solar-translate`.
+
+## What is different
+
+The motivation: a small on-device model can drop or change a figure, an identifier or a safety word, or read a domain term in the wrong sense, and a reader who does not know the target language may not notice. These features aim to make some of that visible. They are not a measured accuracy gain.
+
+- **Spec Lock**: checks that numbers, units, IDs and placeholders, negation and danger words from the source show up in the output. On a failed check it retries once with the literal values protected (negation and danger words cannot be protected this way), then warns. Danger words are checked only for English to Malayalam or Hindi. It is a presence check only and cannot detect, for example, two numbers that were swapped.
+- **Sense Flip**: a domain glossary rewrites the English source before translation, and the app shows the result against the no-context translation. English sources only. The rules help some sentences and can hurt others.
+- **Translate-once proposals**: template text is translated once, saved and reused. Customer and business data is filled in afterwards and never passes through the model.
 
 ## Requirements
 
