@@ -31,6 +31,10 @@ Tests: `node engine/test/unit.mjs`, `node engine/test/run.mjs` (loads the models
 
 Benchmarks: `node engine/scripts/benchmark.mjs 3 1` regenerates [docs/BENCHMARKS.md](docs/BENCHMARKS.md), which includes example outputs.
 
+## Example output
+
+[examples/](examples/) holds a translated variant of the Solar service renewal template and a dictionary for Malayalam and for Hindi, produced by the app's engine and serialization code with the real models (run from a Node script, not reviewed by a native speaker, so expect wording errors). Table total labels are fixed seeds. Open them with "Previously saved translation".
+
 ## Models
 
 `scripts/download-models.mjs` fetches `https://huggingface.co/<repo>/resolve/<revision>/<file>` and checks each SHA-256 against `models/*.manifest.json`. `--verify` checks the local files without network access.

@@ -52,12 +52,17 @@ function tokenizeIndic(s) {
     .replace(/(\d) ([.,:/]) (?=\d)/g, '$1$2').replace(/\s+/g, ' ').trim();
 }
 
+// Identifiers: upper-case hyphen/slash codes with a digit (SITE-KL-204, TVM-A/17) and long letter-digit codes (GSTIN).
+export const ID_CODE = '(?<![A-Za-z0-9_/-])(?:(?=[A-Z0-9/-]*\\d)[A-Z][A-Z0-9]+(?:[-/][A-Z0-9]+)+|(?=\\d*[A-Z])(?=[A-Z]*\\d)[A-Z0-9]{8,})(?![A-Za-z0-9])';
+const NUMERIC = /(~?\d+\.?\d*\s?%?\s?-?\s?~?\d+\.?\d*\s?%|~?\d+%|\d+[-/.,:']\d+[-/.,:'+]\d+(?:\.\d+)?|\d+[-/.:'+]\d+(?:\.\d+)?)/g;
+
 // IndicTransToolkit placeholder patterns (URL pattern simplified; {{...}} added by us).
 const TOOLKIT = [
   /\{\{\s*[^{}]+?\s*\}\}/g,
   /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g,
   /\b(?:(?:https?|ftp):\/\/|www\.)[\w\-./?#&=%]+[\w/]/g,
-  /(~?\d+\.?\d*\s?%?\s?-?\s?~?\d+\.?\d*\s?%|~?\d+%|\d+[-/.,:']\d+[-/.,:'+]\d+(?:\.\d+)?|\d+[-/.:'+]\d+(?:\.\d+)?)/g,
+  new RegExp(ID_CODE, 'g'),
+  NUMERIC,
   /[A-Za-z0-9]*[#|@]\w+/g,
 ];
 
@@ -72,8 +77,8 @@ export function preprocess(sentence, src, extraSpans = []) {
     const i = parts.findIndex((p, n) => n % 2 === 0 && p.includes(span));
     if (i >= 0) { parts[i] = parts[i].replace(span, () => wrap(span)); s = parts.join(''); }
   }
-  TOOLKIT.forEach((re, n) => {
-    s = s.replace(re, (m) => (n === 3 && m.replace(/[ .:]/g, '').length < 4 ? m : wrap(m)));
+  TOOLKIT.forEach((re) => {
+    s = s.replace(re, (m) => (re === NUMERIC && m.replace(/[ .:]/g, '').length < 4 ? m : wrap(m)));
   });
   s = s.replace(/\s+/g, ' ');
   if (src === 'en') return { text: tokenizeEnglish(s), ids };
@@ -82,9 +87,9 @@ export function preprocess(sentence, src, extraSpans = []) {
   return { text: t, ids };
 }
 
-const ID_TAG = /[<[]\s*(?:ID|id|आईडी|आई\s?\.\s?डी\s?\.?|आय\s?डी|आय\.\s?डी\.|आइ\s?डी|ऐडि|ऐटि|आइडि)\s*(\d+)(?:\s*(?:[\]>′]|\^\s*1\b|Â))*/g;
+const ID_TAG = /[<[]\s*(?:ID|id|आईडी|आई\s?\.\s?डी\s?\.?|आय\s?डी|आय\.\s?डी\.|आइ\s?डी|ऐडि|ऐटि|आइडि)\s*(\d+)(?:[sxy](?![A-Za-z0-9])|\s*\\)?(?:\s*(?:[\]>′]|\^\s*\d\b|x1\b|\u0302|Â))*/g;
 
-export function postprocess(raw, tgt, ids) {
+export function postprocess(raw, tgt, ids, source = '') {
   const returned = new Set();
   let s = raw.replace(ID_TAG, (m, n) => {
     if (ids[n - 1] === undefined) return m;
@@ -96,6 +101,9 @@ export function postprocess(raw, tgt, ids) {
     ? s.replace(/ (n't|'(?:s|re|ve|ll|d|m))\b/gi, '$1').replace(/ ([.,!?;:%)\]}])/g, '$1').replace(/([([{]) /g, '$1')
     : s.replace(/ ([!%)\]},.:;>?\u0964\u0965])/g, '$1').replace(/([#$([{<@]) /g, '$1').replace(/ ([-/\\]) /g, '$1')
       .replace(/(\d[,.:/]) (?=\d)/g, '$1');
+  if (tgt === 'en') s = s.replace(/(n) 't\b/gi, "$1't");
+  // The model sometimes writes a label's colon as a visarga.
+  else if (source.includes(':')) s = s.replace(/([\p{L}\p{M}\u0000])[\u0903\u0d03](?=\s|$)/gu, '$1:');
   // Restore after script conversion so protected spans keep their original characters.
   s = s.replace(/\u0000(\d+)\u0000(?=([A-Za-z])?)/g, (_, n, next) => ids[n - 1] + (next ? ' ' : ''));
   return { text: s.trim(), lostSpans: ids.filter((_, i) => !returned.has(i + 1)) };

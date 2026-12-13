@@ -27,3 +27,4 @@ app/public/engine/
 *.docx
 *[Tt]erms*
 .claude/
+submission/

@@ -6,6 +6,7 @@ import { isModelReady, prepare, translate } from '../engine/translate';
 import { LANGUAGES, type Language } from '../engine/types';
 import { pickTextFile, saveTextFile } from '../platform/files';
 import { loadState, saveState } from '../platform/storage';
+import { LABEL_SEEDS } from '../proposal/labels';
 import { render, templateEntries, type Entry } from '../proposal/render';
 import { parseCustomer, parseTemplate, type Customer, type Template } from '../proposal/schema';
 import {
@@ -68,7 +69,7 @@ export default function ProposalScreen() {
       const isTemplate = e.kind === 'template';
       const v = getVariant(s, t, lang);
       const map = isTemplate ? v.texts : (s.dictionaries[lang] ?? {});
-      if (origin === 'machine' && map[e.key]?.text.trim()) return s;
+      if (origin !== 'manual' && map[e.key]?.text.trim()) return s;
       const next = { ...map, [e.key]: { text, origin } };
       return isTemplate
         ? putVariant(s, t, { ...v, texts: next, approved: false })
@@ -150,6 +151,11 @@ export default function ProposalScreen() {
       for (const [n, e] of todo.entries()) {
         if (id !== generation.current) return;
         setProgress(`Translating ${n + 1} of ${todo.length}...`);
+        const label = /\.(column|label)\./.test(e.key) ? LABEL_SEEDS[locale]?.[e.source] : undefined;
+        if (label) {
+          write(template, locale, e, label, 'seed');
+          continue;
+        }
         const r = await translate({
           text: e.source, sourceLanguage: 'en', targetLanguage: locale,
           context: { domain: 'solar', useContext: true },

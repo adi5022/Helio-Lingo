@@ -3,6 +3,11 @@
   "rules": [
     {
       "term": "charge",
+      "match": "\\bcharge\\b(?= (?:is|was) (?:too )?(?:high|low))",
+      "replace": "fee"
+    },
+    {
+      "term": "charge",
       "match": "\\b(extra|additional|service|monthly|fixed|late) charge(s?)\\b",
       "replace": "$1 billing fee$2"
     }

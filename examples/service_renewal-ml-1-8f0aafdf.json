@@ -1,0 +1,202 @@
+{
+  "type": "proposal-variant",
+  "version": 2,
+  "template": {
+    "schemaVersion": 1,
+    "templateId": "service_renewal",
+    "sourceLocale": "en",
+    "title": "Solar service renewal proposal",
+    "variables": {
+      "customerName": {
+        "type": "literal",
+        "source": "customerName"
+      },
+      "proposalId": {
+        "type": "literal",
+        "source": "proposalId"
+      },
+      "siteId": {
+        "type": "literal",
+        "source": "siteId"
+      },
+      "capacity": {
+        "type": "number",
+        "source": "plantCapacityKWp"
+      },
+      "category": {
+        "type": "enum",
+        "source": "plantCategory",
+        "dictionary": "plantCategory"
+      },
+      "mounting": {
+        "type": "enum",
+        "source": "mountingType",
+        "dictionary": "mountingType"
+      },
+      "frequency": {
+        "type": "enum",
+        "source": "serviceFrequency",
+        "dictionary": "serviceFrequency"
+      },
+      "batteryCapacity": {
+        "type": "number",
+        "source": "batteryCapacityKWh"
+      },
+      "validUntil": {
+        "type": "date",
+        "source": "validUntil"
+      },
+      "discount": {
+        "type": "number",
+        "source": "discountPercent"
+      }
+    },
+    "blocks": [
+      {
+        "id": "recipient",
+        "type": "text",
+        "sourceText": "Prepared for {{customerName}}. Proposal reference: {{proposalId}}."
+      },
+      {
+        "id": "intro",
+        "type": "text",
+        "sourceText": "Dear {{customerName}}, we are pleased to offer renewal of maintenance services for your {{category}} solar plant."
+      },
+      {
+        "id": "frequency",
+        "type": "text",
+        "sourceText": "The proposed service frequency is {{frequency}}."
+      },
+      {
+        "id": "discount",
+        "type": "text",
+        "sourceText": "The proposed discount is {{discount}}% of the subtotal."
+      },
+      {
+        "id": "services",
+        "type": "serviceTable",
+        "sourceText": "Proposed services",
+        "repeatFrom": "services",
+        "columns": [
+          {
+            "id": "serviceId",
+            "sourceText": "Service",
+            "type": "enum",
+            "dictionary": "serviceId"
+          },
+          {
+            "id": "quantity",
+            "sourceText": "Quantity",
+            "type": "number"
+          },
+          {
+            "id": "unitPrice",
+            "sourceText": "Unit price",
+            "type": "currency"
+          },
+          {
+            "id": "lineTotal",
+            "sourceText": "Line total",
+            "type": "currency"
+          }
+        ]
+      },
+      {
+        "id": "totals",
+        "type": "totals",
+        "labels": {
+          "subtotal": "Subtotal",
+          "discount": "Discount",
+          "tax": "Tax",
+          "total": "Total proposal value"
+        }
+      },
+      {
+        "id": "battery",
+        "type": "conditionalText",
+        "sourceText": "Battery maintenance is included in the proposed scope.",
+        "visibleWhen": {
+          "field": "hasBattery",
+          "equals": true
+        }
+      },
+      {
+        "id": "validity",
+        "type": "text",
+        "sourceText": "This offer is valid until {{validUntil}}."
+      }
+    ]
+  },
+  "variant": {
+    "templateId": "service_renewal",
+    "sourceVersion": "1-8f0aafdf",
+    "locale": "ml",
+    "approved": false,
+    "texts": {
+      "title": {
+        "text": "സൌരോർജ്ജ സേവന നവീകരണ നിർദ്ദേശം",
+        "origin": "machine"
+      },
+      "recipient": {
+        "text": "{{customerName}}-നായി തയ്യാറെടുത്തു. നിർദ്ദേശത്തിൻറെ റഫറൻസ്: {{proposalId}}.",
+        "origin": "machine"
+      },
+      "intro": {
+        "text": "പ്രിയപ്പെട്ട {{customerName}}, നിങ്ങളുടെ {{category}} സൌരോർജ്ജ നിലയത്തിന്റെ അറ്റകുറ്റപ്പണികൾ പുതുക്കുന്നതിൽ ഞങ്ങൾ സന്തുഷ്ടരാണ്.",
+        "origin": "machine"
+      },
+      "frequency": {
+        "text": "നിർദ്ദിഷ്ട സേവന ആവൃത്തി {{frequency}} ആണ്.",
+        "origin": "machine"
+      },
+      "discount": {
+        "text": "ഉപഗോത്രത്തിൻ്റെ {{discount}}% ആണ് നിർദ്ദിഷ്ട കിഴിവ്.",
+        "origin": "machine"
+      },
+      "services": {
+        "text": "നിർദ്ദിഷ്ട സേവനങ്ങൾ",
+        "origin": "machine"
+      },
+      "services.column.serviceId": {
+        "text": "സേവനം",
+        "origin": "machine"
+      },
+      "services.column.quantity": {
+        "text": "അളവ്",
+        "origin": "machine"
+      },
+      "services.column.unitPrice": {
+        "text": "യൂണിറ്റ് വില",
+        "origin": "machine"
+      },
+      "services.column.lineTotal": {
+        "text": "ഇനത്തിന്റെ തുക",
+        "origin": "seed"
+      },
+      "totals.label.subtotal": {
+        "text": "ഉപആകെ",
+        "origin": "seed"
+      },
+      "totals.label.discount": {
+        "text": "കിഴിവ്",
+        "origin": "machine"
+      },
+      "totals.label.tax": {
+        "text": "നികുതി",
+        "origin": "machine"
+      },
+      "totals.label.total": {
+        "text": "നിർദ്ദേശത്തിന്റെ ആകെ മൂല്യം",
+        "origin": "seed"
+      },
+      "battery": {
+        "text": "ബാറ്ററി അറ്റകുറ്റപ്പണികൾ നിർദ്ദിഷ്ട പരിധിയിൽ ഉൾപ്പെടുത്തിയിട്ടുണ്ട്.",
+        "origin": "machine"
+      },
+      "validity": {
+        "text": "ഈ ഓഫർ {{validUntil}} വരെ സാധുതയുള്ളതാണ്.",
+        "origin": "machine"
+      }
+    }
+  }
+}

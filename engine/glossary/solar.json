@@ -8,7 +8,8 @@
     },
     {
       "term": "string",
-      "match": "\\bstring(s?)\\b",
+      "match": "(?:\\b(?:solar|PV) )?\\bstring(s?)\\b(?: of (?:solar )?panels)?",
+      "requires": "\\b(?:solar|panels?|PV|inverters?|arrays?|modules?|MPPT|DC)\\b",
       "replace": "series of solar panels"
     },
     {
@@ -38,7 +39,7 @@
     },
     {
       "term": "current",
-      "match": "\\bcurrent\\b(?= (?:is|was|exceeds|exceeded|limit|flow|rating))",
+      "match": "(?<!rated )\\bcurrent\\b(?= (?:is|was|exceeds|exceeded|limit|flow|rating))",
       "replace": "electric current"
     }
   ]

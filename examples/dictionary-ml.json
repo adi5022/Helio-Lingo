@@ -1,0 +1,67 @@
+{
+  "type": "proposal-dictionary",
+  "version": 2,
+  "locale": "ml",
+  "terms": {
+    "plantCategory.residential": {
+      "text": "ഗാർഹിക",
+      "origin": "seed"
+    },
+    "plantCategory.commercial": {
+      "text": "വാണിജ്യ",
+      "origin": "seed"
+    },
+    "plantCategory.industrial": {
+      "text": "വ്യാവസായിക",
+      "origin": "seed"
+    },
+    "mountingType.rooftop": {
+      "text": "മേൽക്കൂര",
+      "origin": "machine"
+    },
+    "mountingType.ground_mounted": {
+      "text": "നിലത്ത് ഘടിപ്പിച്ചിരിക്കുന്നു",
+      "origin": "machine"
+    },
+    "serviceFrequency.monthly": {
+      "text": "പ്രതിമാസ",
+      "origin": "machine"
+    },
+    "serviceFrequency.quarterly": {
+      "text": "ത്രൈമാസം",
+      "origin": "machine"
+    },
+    "serviceFrequency.half_yearly": {
+      "text": "അർദ്ധവർഷ",
+      "origin": "machine"
+    },
+    "serviceFrequency.annual": {
+      "text": "വാർഷികം",
+      "origin": "machine"
+    },
+    "serviceId.panel_cleaning": {
+      "text": "സോളാർ പാനൽ ശുചീകരണം",
+      "origin": "machine"
+    },
+    "serviceId.inverter_inspection": {
+      "text": "ഇൻവെർട്ടർ പരിശോധന",
+      "origin": "machine"
+    },
+    "serviceId.electrical_test": {
+      "text": "വൈദ്യുത സുരക്ഷാ പരിശോധന",
+      "origin": "machine"
+    },
+    "serviceId.battery_inspection": {
+      "text": "ബാറ്ററി പരിശോധന",
+      "origin": "machine"
+    },
+    "serviceId.performance_review": {
+      "text": "പ്രകടന അവലോകനം",
+      "origin": "machine"
+    },
+    "serviceId.monitoring": {
+      "text": "വിദൂര നിരീക്ഷണം",
+      "origin": "machine"
+    }
+  }
+}

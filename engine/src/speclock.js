@@ -1,5 +1,5 @@
 // Spec Lock: what must survive translation, and hand-written accepted forms per language.
-import { asciiDigits, normalizeChillu } from './text.js';
+import { asciiDigits, normalizeChillu, ID_CODE } from './text.js';
 
 // [source spellings, accepted forms in any output language]
 const UNITS = [
@@ -29,7 +29,7 @@ const NUM = '\\d+(?:,\\d+)*(?:\\.\\d+)?';
 const UNIT_ALT = UNITS.map((u) => u[0]).join('|');
 const UNIT_RE = new RegExp(`(?<![A-Za-z0-9])(${NUM})\\s?(${UNIT_ALT})(?![A-Za-z0-9])`, 'g');
 const CURRENCY_RE = new RegExp(`(Rs\\.?|INR|₹)\\s?(${NUM})`, 'g');
-const CODE_RE = /\{\{\s*[^{}]+?\s*\}\}|(?<![A-Za-z0-9])(?:[A-Z]{1,6}[-_/]?\d+[A-Z0-9]*(?:[-_/.][A-Z0-9]+)*|\d+[A-Z]{2,}\d*|mm2|mm²)(?![A-Za-z0-9])/g;
+const CODE_RE = new RegExp(`\\{\\{\\s*[^{}]+?\\s*\\}\\}|${ID_CODE}|(?<![A-Za-z0-9])(?:[A-Z]{1,6}[-_/]?\\d+[A-Z0-9]*(?:[-_/.][A-Z0-9]+)*|\\d+[A-Z]{2,}\\d*|mm2|mm²)(?![A-Za-z0-9])`, 'g');
 const NUMBER_RE = new RegExp(`\\d+(?:[.,:/-]\\d+)*`, 'g');
 
 const NEG_SRC = { en: /\b(?:not|no|never|none|without|cannot|neither|nor)\b|n't\b/i, hi: /(?<![\p{L}\p{M}])(?:नहीं|न|मत|बिना|ना)(?![\p{L}\p{M}])/u, ml: /ഇല്ല|അല്ല|അരുത്|രുത്[‌\s.!]|ാതെ|വേണ്ട|ില്ല/ };

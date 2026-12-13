@@ -1,0 +1,67 @@
+{
+  "type": "proposal-dictionary",
+  "version": 2,
+  "locale": "hi",
+  "terms": {
+    "plantCategory.residential": {
+      "text": "आवासीय",
+      "origin": "seed"
+    },
+    "plantCategory.commercial": {
+      "text": "व्यावसायिक",
+      "origin": "seed"
+    },
+    "plantCategory.industrial": {
+      "text": "औद्योगिक",
+      "origin": "seed"
+    },
+    "mountingType.rooftop": {
+      "text": "छत",
+      "origin": "machine"
+    },
+    "mountingType.ground_mounted": {
+      "text": "ग्राउंड-माउंटेड",
+      "origin": "machine"
+    },
+    "serviceFrequency.monthly": {
+      "text": "मासिक",
+      "origin": "machine"
+    },
+    "serviceFrequency.quarterly": {
+      "text": "तिमाही",
+      "origin": "machine"
+    },
+    "serviceFrequency.half_yearly": {
+      "text": "अर्धवार्षिक",
+      "origin": "machine"
+    },
+    "serviceFrequency.annual": {
+      "text": "वार्षिक",
+      "origin": "machine"
+    },
+    "serviceId.panel_cleaning": {
+      "text": "सौर पैनल की सफाई",
+      "origin": "machine"
+    },
+    "serviceId.inverter_inspection": {
+      "text": "इन्वर्टर निरीक्षण",
+      "origin": "machine"
+    },
+    "serviceId.electrical_test": {
+      "text": "विद्युत सुरक्षा परीक्षण",
+      "origin": "machine"
+    },
+    "serviceId.battery_inspection": {
+      "text": "बैटरी का निरीक्षण",
+      "origin": "machine"
+    },
+    "serviceId.performance_review": {
+      "text": "प्रदर्शन समीक्षा",
+      "origin": "machine"
+    },
+    "serviceId.monitoring": {
+      "text": "दूरस्थ निगरानी",
+      "origin": "machine"
+    }
+  }
+}

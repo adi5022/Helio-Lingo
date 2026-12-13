@@ -24,7 +24,7 @@ export function createEngine({ getModel, getGlossary = async () => null }) {
     const g = await model.generate(`${TAGS[src]} ${TAGS[tgt]} ${text}`);
     stats.inputTokens += g.inputTokens;
     stats.outputTokens += g.outputTokens;
-    const p = postprocess(g.text, tgt, ids);
+    const p = postprocess(g.text, tgt, ids, sentence);
     return { ...p, raw: g.text, modelInput: text, truncated: g.truncated };
   }
 

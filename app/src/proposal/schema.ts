@@ -69,7 +69,7 @@ export function parseTemplate(raw: unknown): Template {
     const type = oneOf(o.type, ['text', 'conditionalText', 'serviceTable', 'totals'], `${id}.type`);
     if (type === 'totals') {
       const labels: Record<string, string> = {};
-      for (const [k, v] of Object.entries(obj(o.labels, `${id}.labels`))) labels[k] = str(v, `${id}.labels.${k}`);
+      for (const [k, v] of Object.entries(obj(o.labels, `${id}.labels`))) labels[oneOf(k, ['subtotal', 'discount', 'tax', 'total'], `${id}.labels key "${k}"`)] = str(v, `${id}.labels.${k}`);
       return { id, type, labels };
     }
     const sourceText = str(o.sourceText, `${id}.sourceText`);
