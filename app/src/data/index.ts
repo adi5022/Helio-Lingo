@@ -1,0 +1,22 @@
+import t0 from './templates/annual_maintenance.json';
+import t1 from './templates/asset_care.json';
+import t2 from './templates/performance_service.json';
+import t3 from './templates/safety_service.json';
+import t4 from './templates/service_renewal.json';
+import c01 from './customers/customer_01.json';
+import c02 from './customers/customer_02.json';
+import c03 from './customers/customer_03.json';
+import c04 from './customers/customer_04.json';
+import c05 from './customers/customer_05.json';
+import c06 from './customers/customer_06.json';
+import c07 from './customers/customer_07.json';
+import c08 from './customers/customer_08.json';
+import c09 from './customers/customer_09.json';
+import c10 from './customers/customer_10.json';
+import categories from './dictionaries/categories.json';
+import packHi from './dictionaries/pack_hi.json';
+import packMl from './dictionaries/pack_ml.json';
+
+export const TEMPLATES: unknown[] = [t0, t1, t2, t3, t4];
+export const CUSTOMERS: unknown[] = [c01, c02, c03, c04, c05, c06, c07, c08, c09, c10];
+export const DICTIONARIES: unknown[] = [categories, packMl, packHi];

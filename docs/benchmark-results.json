@@ -1,0 +1,1292 @@
+{
+ "env": {
+  "date": "2026-12-13T13:37:00.361Z",
+  "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+  "logicalCores": 12,
+  "ramGB": 15.8,
+  "os": "Windows 11 Home Single Language 10.0.26300",
+  "node": "v22.19.0",
+  "ort": "1.31.1",
+  "threads": 1,
+  "repeats": 3
+ },
+ "cold": [
+  {
+   "src": "en",
+   "tgt": "ml",
+   "loadMs": 6561.854399999999,
+   "firstMs": 5552.166499999999,
+   "startRss": 50.5,
+   "loadedRss": 1103.7,
+   "peakRss": 1266.7
+  },
+  {
+   "src": "ml",
+   "tgt": "en",
+   "loadMs": 5876.1237,
+   "firstMs": 1633.5564000000004,
+   "startRss": 50.6,
+   "loadedRss": 783.4,
+   "peakRss": 914.6
+  }
+ ],
+ "memory": {
+  "startRss": 50.9,
+  "bothLoadedRss": 1334.9,
+  "peakRss": 1515.5
+ },
+ "sizes": {
+  "en-indic": {
+   "runtimeFiles": 309.3,
+   "allDownloaded": 317.4
+  },
+  "indic-en": {
+   "runtimeFiles": 261.7,
+   "allDownloaded": 269.8
+  }
+ },
+ "runtime": [
+  [
+   "onnxruntime-web/dist/ort.wasm.min.mjs",
+   0.1
+  ],
+  [
+   "onnxruntime-web/dist/ort-wasm-simd-threaded.mjs",
+   0
+  ],
+  [
+   "onnxruntime-web/dist/ort-wasm-simd-threaded.wasm",
+   14.8
+  ],
+  [
+   "@huggingface/tokenizers/dist/tokenizers.mjs",
+   0.1
+  ]
+ ],
+ "items": [
+  {
+   "id": "T01",
+   "kind": "short",
+   "src": "en",
+   "tgt": "ml",
+   "domain": "solar",
+   "source": "Why did electricity generation from inverter INV-03 decrease by 20% today?",
+   "baselineMs": [
+    2910.2593999999954,
+    2695.1365000000005,
+    2833.139000000003
+   ],
+   "customMs": [
+    5089.079300000005,
+    5133.607900000003,
+    4845.499300000003
+   ],
+   "baseline": "എന്തുകൊണ്ടാണ് ഇൻവെർട്ടർ ഐഎൻവി-03-ൽ നിന്നുള്ള വൈദ്യുതി ഉൽപ്പാദനം ഇന്ന് 20 ശതമാനം കുറച്ചത്?",
+   "custom": "എന്തുകൊണ്ടാണ് ഇൻവെർട്ടർ INV-03ൽ നിന്നുള്ള വൈദ്യുതി ഉൽപ്പാദനം ഇന്ന് 20 ശതമാനം കുറച്ചത്?",
+   "warnings": [],
+   "retries": 1,
+   "terms": [],
+   "baselineChecks": {
+    "total": 2,
+    "failed": 1
+   },
+   "customChecks": {
+    "total": 2,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T02",
+   "kind": "short",
+   "src": "en",
+   "tgt": "ml",
+   "domain": "battery",
+   "source": "Do not restart the equipment until the insulation fault is resolved.",
+   "baselineMs": [
+    1730.7174000000014,
+    1775.5731000000014,
+    1751.365899999997
+   ],
+   "customMs": [
+    1819.9988999999987,
+    1753.027900000001,
+    1784.4017000000022
+   ],
+   "baseline": "ഇൻസുലേഷൻ തകരാർ പരിഹരിക്കുന്നതുവരെ ഉപകരണങ്ങൾ പുനരാരംഭിക്കരുത്.",
+   "custom": "ഇൻസുലേഷൻ തകരാർ പരിഹരിക്കുന്നതുവരെ ഉപകരണങ്ങൾ പുനരാരംഭിക്കരുത്.",
+   "warnings": [],
+   "retries": 0,
+   "terms": [],
+   "baselineChecks": {
+    "total": 1,
+    "failed": 0
+   },
+   "customChecks": {
+    "total": 1,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T03",
+   "kind": "short",
+   "src": "en",
+   "tgt": "ml",
+   "domain": "billing",
+   "source": "The service charge is INR 12500.",
+   "baselineMs": [
+    983.3846000000049,
+    752.2198000000062,
+    851.4614999999903
+   ],
+   "customMs": [
+    1820.9256999999925,
+    1836.49549999999,
+    1892.569399999993
+   ],
+   "baseline": "12500 രൂപയാണ് സർവീസ് ചാർജ്.",
+   "custom": "12500 രൂപയാണ് സർവീസ് ബില്ലിംഗ് ഫീസ്.",
+   "warnings": [],
+   "retries": 0,
+   "terms": [
+    "charge"
+   ],
+   "baselineChecks": {
+    "total": 1,
+    "failed": 0
+   },
+   "customChecks": {
+    "total": 1,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T04",
+   "kind": "short",
+   "src": "en",
+   "tgt": "ml",
+   "domain": "solar",
+   "source": "The string is damaged.",
+   "baselineMs": [
+    1009.8031999999948,
+    969.7163,
+    1251.1053000000102
+   ],
+   "customMs": [
+    2242.0304000000033,
+    2782.8141000000032,
+    2796.445200000002
+   ],
+   "baseline": "ചരടിന് കേടുപാടുകൾ സംഭവിച്ചിട്ടുണ്ട്.",
+   "custom": "സോളാർ പാനലുകളുടെ പരമ്പരയ്ക്ക് കേടുപാടുകൾ സംഭവിച്ചു.",
+   "warnings": [],
+   "retries": 0,
+   "terms": [
+    "string"
+   ],
+   "baselineChecks": {
+    "total": 0,
+    "failed": 0
+   },
+   "customChecks": {
+    "total": 0,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T05",
+   "kind": "short",
+   "src": "en",
+   "tgt": "ml",
+   "domain": "general",
+   "source": "Do not open it before the recipient confirms.",
+   "baselineMs": [
+    1563.984500000006,
+    1564.7214999999997,
+    1526.9139999999898
+   ],
+   "customMs": [
+    1625.4150999999983,
+    1450.1012000000046,
+    1327.8815000000031
+   ],
+   "baseline": "സ്വീകർത്താവ് സ്ഥിരീകരിക്കുന്നതിനുമുമ്പ് അത് തുറക്കരുത്.",
+   "custom": "സ്വീകർത്താവ് സ്ഥിരീകരിക്കുന്നതിനുമുമ്പ് അത് തുറക്കരുത്.",
+   "warnings": [],
+   "retries": 0,
+   "terms": [],
+   "baselineChecks": {
+    "total": 1,
+    "failed": 0
+   },
+   "customChecks": {
+    "total": 1,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T01",
+   "kind": "passage",
+   "src": "en",
+   "tgt": "ml",
+   "domain": "solar",
+   "source": "Why did electricity generation from inverter INV-03 decrease by 20% today? The plant generated 125.4 kWh less than expected. Check whether the solar string is faulty or the inverter was offline.",
+   "baselineMs": [
+    6932.813500000004
+   ],
+   "customMs": [
+    14923.005099999995
+   ],
+   "baseline": "എന്തുകൊണ്ടാണ് ഇൻവെർട്ടർ ഐഎൻവി-03-ൽ നിന്നുള്ള വൈദ്യുതി ഉൽപ്പാദനം ഇന്ന് 20 ശതമാനം കുറച്ചത്? പ്രതീക്ഷിച്ചതിലും 125.4 കിലോവാട്ട് കുറവ് മാത്രമാണ് പ്ലാന്റ് ഉൽപ്പാദിപ്പിച്ചത്. സോളാർ സ്ട്രിംഗ് തകരാറിലാണോ അതോ ഇൻവെർട്ടർ ഓഫ്ലൈനിൽ ആയിരുന്നോ എന്ന് പരിശോധിക്കുക.",
+   "custom": "എന്തുകൊണ്ടാണ് ഇൻവെർട്ടർ INV-03ൽ നിന്നുള്ള വൈദ്യുതി ഉൽപ്പാദനം ഇന്ന് 20 ശതമാനം കുറച്ചത്? പ്രതീക്ഷിച്ചതിലും കുറഞ്ഞ അളവിൽ 125.4 kWh വൈദ്യുതി ഉത്പാദിപ്പിച്ചു. സോളാർ പാനലുകളുടെ സോളാർ സീരീസ് തകരാറിലാണോ അതോ ഇൻവെർട്ടർ ഓഫ്ലൈനിൽ ആയിരുന്നോ എന്ന് പരിശോധിക്കുക.",
+   "warnings": [],
+   "retries": 1,
+   "terms": [
+    "plant",
+    "string"
+   ],
+   "baselineChecks": {
+    "total": 3,
+    "failed": 1
+   },
+   "customChecks": {
+    "total": 3,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T02",
+   "kind": "passage",
+   "src": "en",
+   "tgt": "ml",
+   "domain": "battery",
+   "source": "Battery SOC fell from 85% to 20%. The meter showed -2.5 kW during grid export. Alarm 039 is still active. Do not restart the equipment until the insulation fault is resolved.",
+   "baselineMs": [
+    6596.399799999999
+   ],
+   "customMs": [
+    7972.4042000000045
+   ],
+   "baseline": "ബാറ്ററി എസ്. ഒ. സി 85 ശതമാനത്തിൽ നിന്ന് 20 ശതമാനമായി കുറഞ്ഞു. ഗ്രിഡ് കയറ്റുമതിയുടെ സമയത്ത് മീറ്റർ-2.5 കിലോവാട്ട് കാണിച്ചു. അലാരം 039 ഇപ്പോഴും സജീവമാണ്. ഇൻസുലേഷൻ തകരാർ പരിഹരിക്കുന്നതുവരെ ഉപകരണങ്ങൾ പുനരാരംഭിക്കരുത്.",
+   "custom": "ബാറ്ററി എസ്ഒസി 85% ൽ നിന്ന് 20% ആയി കുറഞ്ഞു. ഗ്രിഡ് കയറ്റുമതിയുടെ സമയത്ത് മീറ്റർ-2.5 കിലോവാട്ട് കാണിച്ചു. അലാരം 039 ഇപ്പോഴും സജീവമാണ്. ഇൻസുലേഷൻ തകരാർ പരിഹരിക്കുന്നതുവരെ ഉപകരണങ്ങൾ പുനരാരംഭിക്കരുത്.",
+   "warnings": [],
+   "retries": 1,
+   "terms": [],
+   "baselineChecks": {
+    "total": 5,
+    "failed": 2
+   },
+   "customChecks": {
+    "total": 5,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T03",
+   "kind": "passage",
+   "src": "en",
+   "tgt": "ml",
+   "domain": "billing",
+   "source": "The service charge is INR 12500. Apply the 7.5% discount to the service subtotal, not to the tax amount. The quotation is valid until 31 January 2027. Do not change the agreed service frequency.",
+   "baselineMs": [
+    4330.292599999986
+   ],
+   "customMs": [
+    6033.3863999999885
+   ],
+   "baseline": "12500 രൂപയാണ് സർവീസ് ചാർജ്. 7.5 ശതമാനം കിഴിവ് സേവന സബ് ടോട്ടലിലേക്ക് ബാധകമാക്കുക, നികുതി തുകയല്ല. 2027 ജനുവരി 31 വരെ ഈ ഉദ്ധരണിക്ക് സാധുതയുണ്ട്. അംഗീകരിച്ച സേവന ആവൃത്തി മാറ്റരുത്.",
+   "custom": "12500 രൂപയാണ് സർവീസ് ബില്ലിംഗ് ഫീസ്. 7.5 ശതമാനം കിഴിവ് സേവന സബ് ടോട്ടലിലേക്ക് ബാധകമാക്കുക, നികുതി തുകയല്ല. 2027 ജനുവരി 31 വരെ ഈ ഉദ്ധരണിക്ക് സാധുതയുണ്ട്. അംഗീകരിച്ച സേവന ആവൃത്തി മാറ്റരുത്.",
+   "warnings": [],
+   "retries": 0,
+   "terms": [
+    "charge"
+   ],
+   "baselineChecks": {
+    "total": 5,
+    "failed": 0
+   },
+   "customChecks": {
+    "total": 5,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T04",
+   "kind": "passage",
+   "src": "en",
+   "tgt": "ml",
+   "domain": "solar",
+   "source": "The string is damaged. Inspect it before continuing.",
+   "baselineMs": [
+    1768.8516999999993
+   ],
+   "customMs": [
+    3083.181899999996
+   ],
+   "baseline": "ചരടിന് കേടുപാടുകൾ സംഭവിച്ചിട്ടുണ്ട്. തുടരുന്നതിന് മുമ്പ് അത് പരിശോധിക്കുക.",
+   "custom": "സോളാർ പാനലുകളുടെ പരമ്പരയ്ക്ക് കേടുപാടുകൾ സംഭവിച്ചു. തുടരുന്നതിന് മുമ്പ് അത് പരിശോധിക്കുക.",
+   "warnings": [],
+   "retries": 0,
+   "terms": [
+    "string"
+   ],
+   "baselineChecks": {
+    "total": 0,
+    "failed": 0
+   },
+   "customChecks": {
+    "total": 0,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T05",
+   "kind": "passage",
+   "src": "en",
+   "tgt": "ml",
+   "domain": "general",
+   "source": "If the delivery arrives after 4:30 PM, leave the sealed package with reception. Do not open it before the recipient confirms. The recipient will collect it the next morning.",
+   "baselineMs": [
+    4576.234499999991
+   ],
+   "customMs": [
+    8353.343099999998
+   ],
+   "baseline": "വൈകുന്നേരം 4.30ന് ശേഷം ഡെലിവറി എത്തുകയാണെങ്കിൽ, സീൽ ചെയ്ത പാക്കേജ് സ്വീകരണത്തോടൊപ്പം ഉപേക്ഷിക്കുക. സ്വീകർത്താവ് സ്ഥിരീകരിക്കുന്നതിനുമുമ്പ് അത് തുറക്കരുത്. സ്വീകർത്താവ് പിറ്റേന്ന് രാവിലെ അത് ശേഖരിക്കും.",
+   "custom": "4:30 PM ന് ശേഷം ഡെലിവറി എത്തുകയാണെങ്കിൽ, സീൽ ചെയ്ത പാക്കേജ് റിസപ്ഷനോടൊപ്പം വയ്ക്കുക. സ്വീകർത്താവ് സ്ഥിരീകരിക്കുന്നതിനുമുമ്പ് അത് തുറക്കരുത്. സ്വീകർത്താവ് പിറ്റേന്ന് രാവിലെ അത് ശേഖരിക്കും.",
+   "warnings": [],
+   "retries": 1,
+   "terms": [],
+   "baselineChecks": {
+    "total": 2,
+    "failed": 1
+   },
+   "customChecks": {
+    "total": 2,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T01",
+   "kind": "short",
+   "src": "ml",
+   "tgt": "en",
+   "domain": "solar",
+   "source": "INV-03 ഇൻവെർട്ടറിന്റെ വൈദ്യുതി ഉൽപ്പാദനം ഇന്ന് 20% കുറഞ്ഞത് എന്തുകൊണ്ടാണ്?",
+   "baselineMs": [
+    1238.0944000000018,
+    1263.6162000000186,
+    1416.627999999997
+   ],
+   "customMs": [
+    1259.4225999999908,
+    1440.7320000000182,
+    1438.6208000000042
+   ],
+   "baseline": "Why is the power output of the INV-03 inverter down 20 percent today?",
+   "custom": "Why is the power output of the INV-03 inverter down 20 percent today?",
+   "warnings": [],
+   "retries": 0,
+   "terms": [],
+   "baselineChecks": {
+    "total": 2,
+    "failed": 0
+   },
+   "customChecks": {
+    "total": 2,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T02",
+   "kind": "short",
+   "src": "ml",
+   "tgt": "en",
+   "domain": "battery",
+   "source": "ഇൻസുലേഷൻ തകരാർ പരിഹരിക്കുന്നതുവരെ ഉപകരണം പുനരാരംഭിക്കരുത്.",
+   "baselineMs": [
+    1016.8132000000041,
+    973.4271999999764,
+    1019.8931000000157
+   ],
+   "customMs": [
+    984.8127000000095,
+    939.6199000000197,
+    938.8845000000147
+   ],
+   "baseline": "Do not restart the device until the insulation fault is fixed.",
+   "custom": "Do not restart the device until the insulation fault is fixed.",
+   "warnings": [],
+   "retries": 0,
+   "terms": [],
+   "baselineChecks": {
+    "total": 1,
+    "failed": 0
+   },
+   "customChecks": {
+    "total": 1,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T03",
+   "kind": "short",
+   "src": "ml",
+   "tgt": "en",
+   "domain": "billing",
+   "source": "സേവന നിരക്ക് INR 12500 ആണ്.",
+   "baselineMs": [
+    619.5764000000199,
+    616.0978999999934,
+    556.5939999999828
+   ],
+   "customMs": [
+    603.1839000000036,
+    632.3890000000247,
+    597.0530000000144
+   ],
+   "baseline": "The service rate is INR 12500.",
+   "custom": "The service rate is INR 12500.",
+   "warnings": [],
+   "retries": 0,
+   "terms": [],
+   "baselineChecks": {
+    "total": 1,
+    "failed": 0
+   },
+   "customChecks": {
+    "total": 1,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T04",
+   "kind": "short",
+   "src": "ml",
+   "tgt": "en",
+   "domain": "solar",
+   "source": "സോളാർ സ്ട്രിംഗിൽ കേടുപാടുണ്ട്.",
+   "baselineMs": [
+    494.73200000001816,
+    489.42540000000736,
+    421.5243999999948
+   ],
+   "customMs": [
+    450.82620000001043,
+    546.4417000000249,
+    498.52249999999185
+   ],
+   "baseline": "The solar string is damaged.",
+   "custom": "The solar string is damaged.",
+   "warnings": [],
+   "retries": 0,
+   "terms": [],
+   "baselineChecks": {
+    "total": 0,
+    "failed": 0
+   },
+   "customChecks": {
+    "total": 0,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T05",
+   "kind": "short",
+   "src": "ml",
+   "tgt": "en",
+   "domain": "general",
+   "source": "സ്വീകർത്താവ് സ്ഥിരീകരിക്കുന്നതിന് മുമ്പ് അത് തുറക്കരുത്.",
+   "baselineMs": [
+    739.2790000000095,
+    691.6316999999981,
+    853.3800000000047
+   ],
+   "customMs": [
+    717.3813000000082,
+    692.4355999999971,
+    765.4077999999863
+   ],
+   "baseline": "Don 't open it before the recipient confirms it.",
+   "custom": "Don 't open it before the recipient confirms it.",
+   "warnings": [
+    "Check negation \"രുത്.\": not found as expected in the translation of \"സ്വീകർത്താവ് സ്ഥിരീകരിക്കുന്നതിന് മുമ്പ് അത് തുറക്കരുത്.\""
+   ],
+   "retries": 0,
+   "terms": [],
+   "baselineChecks": {
+    "total": 1,
+    "failed": 1
+   },
+   "customChecks": {
+    "total": 1,
+    "failed": 1
+   }
+  },
+  {
+   "id": "T01",
+   "kind": "passage",
+   "src": "ml",
+   "tgt": "en",
+   "domain": "solar",
+   "source": "INV-03 ഇൻവെർട്ടറിന്റെ വൈദ്യുതി ഉൽപ്പാദനം ഇന്ന് 20% കുറഞ്ഞത് എന്തുകൊണ്ടാണ്? പ്രതീക്ഷിച്ചതിനേക്കാൾ 125.4 kWh കുറവാണ് പ്ലാന്റ് ഉൽപ്പാദിപ്പിച്ചത്. സോളാർ സ്ട്രിംഗിൽ തകരാറുണ്ടോ അല്ലെങ്കിൽ ഇൻവെർട്ടർ ഓഫ്‌ലൈനായിരുന്നോ എന്ന് പരിശോധിക്കുക.",
+   "baselineMs": [
+    3066.816999999981
+   ],
+   "customMs": [
+    3235.70180000001
+   ],
+   "baseline": "Why is the power output of the INV-03 inverter down 20 percent today? The plant produced 125.4 kWh less than expected. Check to see if the solar string is malfunctioning or if the inverter was offline.",
+   "custom": "Why is the power output of the INV-03 inverter down 20 percent today? The plant produced less than the expected 125.4 kWh. Check to see if the solar string is malfunctioning or if the inverter was offline.",
+   "warnings": [
+    "Check negation \"അല്ല\": not found as expected in the translation of \"സോളാർ സ്ട്രിംഗിൽ തകരാറുണ്ടോ അല്ലെങ്കിൽ ഇൻവെർട്ടർ ഓഫ്‌ലൈനായിരുന്നോ എന്ന് പരിശോധിക്കുക.\""
+   ],
+   "retries": 0,
+   "terms": [],
+   "baselineChecks": {
+    "total": 4,
+    "failed": 1
+   },
+   "customChecks": {
+    "total": 4,
+    "failed": 1
+   }
+  },
+  {
+   "id": "T02",
+   "kind": "passage",
+   "src": "ml",
+   "tgt": "en",
+   "domain": "battery",
+   "source": "ബാറ്ററിയുടെ SOC 85% ൽ നിന്ന് 20% ആയി കുറഞ്ഞു. ഗ്രിഡിലേക്ക് വൈദ്യുതി കയറ്റുമതി ചെയ്തപ്പോൾ മീറ്ററിൽ -2.5 kW രേഖപ്പെടുത്തി. അലാറം 039 ഇപ്പോഴും സജീവമാണ്. ഇൻസുലേഷൻ തകരാർ പരിഹരിക്കുന്നതുവരെ ഉപകരണം പുനരാരംഭിക്കരുത്.",
+   "baselineMs": [
+    3376.0656999999774
+   ],
+   "customMs": [
+    3799.9437000000034
+   ],
+   "baseline": "The battery's SOC has dropped from 85 percent to 20 percent. When electricity was exported to the grid, it was recorded as -2.5 kW per meter. Alarm 039 is still active. Do not restart the device until the insulation fault is fixed.",
+   "custom": "The battery's SOC has dropped from 85 percent to 20 percent. When electricity was exported to the grid, it was recorded as -2.5 kW per meter. Alarm 039 is still active. Do not restart the device until the insulation fault is fixed.",
+   "warnings": [],
+   "retries": 0,
+   "terms": [],
+   "baselineChecks": {
+    "total": 5,
+    "failed": 0
+   },
+   "customChecks": {
+    "total": 5,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T03",
+   "kind": "passage",
+   "src": "ml",
+   "tgt": "en",
+   "domain": "billing",
+   "source": "സേവന നിരക്ക് INR 12500 ആണ്. 7.5% കിഴിവ് സേവനങ്ങളുടെ ഉപമൊത്ത തുകയ്ക്ക് ബാധകമാക്കുക, നികുതി തുകയ്ക്കല്ല. ക്വട്ടേഷൻ 31 January 2027 വരെ സാധുവാണ്. സമ്മതിച്ച സേവന ഇടവേള മാറ്റരുത്.",
+   "baselineMs": [
+    3713.7857000000076
+   ],
+   "customMs": [
+    4958.466799999995
+   ],
+   "baseline": "The service rate is INR 12500. Apply the 7. 5% discount to the sub-all amount of services, not the tax amount. The quotation is valid until 31 January 2027. Do not change the agreed service interval.",
+   "custom": "The service rate is INR 12500. Apply the 7.5%} deduction to the total amount of services, not the tax amount. The quotation is valid until 31 January 2027. Do not change the agreed service interval.",
+   "warnings": [],
+   "retries": 1,
+   "terms": [],
+   "baselineChecks": {
+    "total": 5,
+    "failed": 1
+   },
+   "customChecks": {
+    "total": 5,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T04",
+   "kind": "passage",
+   "src": "ml",
+   "tgt": "en",
+   "domain": "solar",
+   "source": "സോളാർ സ്ട്രിംഗിൽ കേടുപാടുണ്ട്. തുടരുന്നതിന് മുമ്പ് അത് പരിശോധിക്കുക.",
+   "baselineMs": [
+    977.6070999999938
+   ],
+   "customMs": [
+    923.7130000000179
+   ],
+   "baseline": "The solar string is damaged. Check it before continuing.",
+   "custom": "The solar string is damaged. Check it before continuing.",
+   "warnings": [],
+   "retries": 0,
+   "terms": [],
+   "baselineChecks": {
+    "total": 0,
+    "failed": 0
+   },
+   "customChecks": {
+    "total": 0,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T05",
+   "kind": "passage",
+   "src": "ml",
+   "tgt": "en",
+   "domain": "general",
+   "source": "ഡെലിവറി 4:30 PM കഴിഞ്ഞ് എത്തിയാൽ സീൽ ചെയ്ത പാക്കറ്റ് റിസപ്ഷനിൽ ഏൽപ്പിക്കുക. സ്വീകർത്താവ് സ്ഥിരീകരിക്കുന്നതിന് മുമ്പ് അത് തുറക്കരുത്. അടുത്ത ദിവസം രാവിലെ സ്വീകർത്താവ് അത് വാങ്ങും.",
+   "baselineMs": [
+    3053.412100000016
+   ],
+   "customMs": [
+    4208.34659999999
+   ],
+   "baseline": "If the delivery arrives after 4: 30 p.m., hand the sealed packet over to the reception. Don 't open it before the recipient confirms it. The recipient will purchase it the next morning.",
+   "custom": "If delivery arrives after 4:30 ⁄ 2 PM, hand the sealed packet over to the reception. Don 't open it before the recipient confirms it. The recipient will purchase it the next morning.",
+   "warnings": [
+    "Check negation \"രുത്.\": not found as expected in the translation of \"സ്വീകർത്താവ് സ്ഥിരീകരിക്കുന്നതിന് മുമ്പ് അത് തുറക്കരുത്.\""
+   ],
+   "retries": 1,
+   "terms": [],
+   "baselineChecks": {
+    "total": 2,
+    "failed": 2
+   },
+   "customChecks": {
+    "total": 2,
+    "failed": 1
+   }
+  },
+  {
+   "id": "T01",
+   "kind": "short",
+   "src": "en",
+   "tgt": "hi",
+   "domain": "solar",
+   "source": "Why did electricity generation from inverter INV-03 decrease by 20% today?",
+   "baselineMs": [
+    1852.7282000000123,
+    2020.5123000000021,
+    2266.5692999999737
+   ],
+   "customMs": [
+    3207.6615000000165,
+    3599.116699999984,
+    3871.712499999994
+   ],
+   "baseline": "इन्वर्टर आई. एन. वी.-03 से बिजली उत्पादन में आज 20 प्रतिशत की कमी क्यों आई?",
+   "custom": "इन्वर्टर INV-03 से बिजली उत्पादन में आज 20 प्रतिशत की कमी क्यों आई?",
+   "warnings": [],
+   "retries": 1,
+   "terms": [],
+   "baselineChecks": {
+    "total": 2,
+    "failed": 1
+   },
+   "customChecks": {
+    "total": 2,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T02",
+   "kind": "short",
+   "src": "en",
+   "tgt": "hi",
+   "domain": "battery",
+   "source": "Do not restart the equipment until the insulation fault is resolved.",
+   "baselineMs": [
+    1843.3040000000037,
+    2023.9488999999885,
+    1709.4407999999821
+   ],
+   "customMs": [
+    2121.3150000000023,
+    1726.7016000000003,
+    1728.1916000000201
+   ],
+   "baseline": "जब तक इन्सुलेशन फॉल्ट का समाधान नहीं हो जाता, तब तक उपकरण को फिर से शुरू न करें।",
+   "custom": "जब तक इन्सुलेशन फॉल्ट का समाधान नहीं हो जाता, तब तक उपकरण को फिर से शुरू न करें।",
+   "warnings": [],
+   "retries": 0,
+   "terms": [],
+   "baselineChecks": {
+    "total": 1,
+    "failed": 0
+   },
+   "customChecks": {
+    "total": 1,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T03",
+   "kind": "short",
+   "src": "en",
+   "tgt": "hi",
+   "domain": "billing",
+   "source": "The service charge is INR 12500.",
+   "baselineMs": [
+    671.3538000000117,
+    620.143699999986,
+    576.4801000000152
+   ],
+   "customMs": [
+    1361.6382999999914,
+    1369.47530000002,
+    1349.0574999999953
+   ],
+   "baseline": "सेवा शुल्क 12500 रुपये है।",
+   "custom": "सेवा बिलिंग शुल्क 12500 रुपये है।",
+   "warnings": [],
+   "retries": 0,
+   "terms": [
+    "charge"
+   ],
+   "baselineChecks": {
+    "total": 1,
+    "failed": 0
+   },
+   "customChecks": {
+    "total": 1,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T04",
+   "kind": "short",
+   "src": "en",
+   "tgt": "hi",
+   "domain": "solar",
+   "source": "The string is damaged.",
+   "baselineMs": [
+    495.0034999999916,
+    573.0345999999845,
+    668.2264000000141
+   ],
+   "customMs": [
+    1236.5060999999987,
+    1465.0011999999988,
+    1844.3600999999908
+   ],
+   "baseline": "तार क्षतिग्रस्त हो गया है।",
+   "custom": "सौर पैनलों की श्रृंखला क्षतिग्रस्त हो गई है।",
+   "warnings": [],
+   "retries": 0,
+   "terms": [
+    "string"
+   ],
+   "baselineChecks": {
+    "total": 0,
+    "failed": 0
+   },
+   "customChecks": {
+    "total": 0,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T05",
+   "kind": "short",
+   "src": "en",
+   "tgt": "hi",
+   "domain": "general",
+   "source": "Do not open it before the recipient confirms.",
+   "baselineMs": [
+    1347.7552000000142,
+    1082.6678000000538,
+    953.8143000000273
+   ],
+   "customMs": [
+    1394.7938999999897,
+    1102.3680000000168,
+    905.7682999999961
+   ],
+   "baseline": "प्राप्तकर्ता की पुष्टि होने से पहले इसे न खोलें।",
+   "custom": "प्राप्तकर्ता की पुष्टि होने से पहले इसे न खोलें।",
+   "warnings": [],
+   "retries": 0,
+   "terms": [],
+   "baselineChecks": {
+    "total": 1,
+    "failed": 0
+   },
+   "customChecks": {
+    "total": 1,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T01",
+   "kind": "passage",
+   "src": "en",
+   "tgt": "hi",
+   "domain": "solar",
+   "source": "Why did electricity generation from inverter INV-03 decrease by 20% today? The plant generated 125.4 kWh less than expected. Check whether the solar string is faulty or the inverter was offline.",
+   "baselineMs": [
+    4266.709900000016
+   ],
+   "customMs": [
+    9166.651500000036
+   ],
+   "baseline": "इन्वर्टर आई. एन. वी.-03 से बिजली उत्पादन में आज 20 प्रतिशत की कमी क्यों आई? संयंत्र ने उम्मीद से 125.4 किलोवाट घंटे कम उत्पादन किया। जाँच करें कि क्या सौर तार दोषपूर्ण है या इन्वर्टर ऑफ़लाइन था।",
+   "custom": "इन्वर्टर INV-03 से बिजली उत्पादन में आज 20 प्रतिशत की कमी क्यों आई? बिजली संयंत्र ने उम्मीद से कम 125.4 kWh का उत्पादन किया। जाँच करें कि क्या सौर पैनलों की सौर श्रृंखला दोषपूर्ण है या इन्वर्टर ऑफ़लाइन था।",
+   "warnings": [],
+   "retries": 1,
+   "terms": [
+    "plant",
+    "string"
+   ],
+   "baselineChecks": {
+    "total": 3,
+    "failed": 1
+   },
+   "customChecks": {
+    "total": 3,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T02",
+   "kind": "passage",
+   "src": "en",
+   "tgt": "hi",
+   "domain": "battery",
+   "source": "Battery SOC fell from 85% to 20%. The meter showed -2.5 kW during grid export. Alarm 039 is still active. Do not restart the equipment until the insulation fault is resolved.",
+   "baselineMs": [
+    4360.2647
+   ],
+   "customMs": [
+    4190.422599999991
+   ],
+   "baseline": "बैटरी एसओसी 85 प्रतिशत से गिरकर 20 प्रतिशत हो गई। ग्रिड निर्यात के दौरान मीटर-2.5 किलोवाट दिखा। अलार्म 039 अभी भी सक्रिय है। जब तक इन्सुलेशन फॉल्ट का समाधान नहीं हो जाता, तब तक उपकरण को फिर से शुरू न करें।",
+   "custom": "बैटरी एसओसी 85 प्रतिशत से गिरकर 20 प्रतिशत हो गई। ग्रिड निर्यात के दौरान मीटर-2.5 किलोवाट दिखा। अलार्म 039 अभी भी सक्रिय है। जब तक इन्सुलेशन फॉल्ट का समाधान नहीं हो जाता, तब तक उपकरण को फिर से शुरू न करें।",
+   "warnings": [],
+   "retries": 0,
+   "terms": [],
+   "baselineChecks": {
+    "total": 5,
+    "failed": 0
+   },
+   "customChecks": {
+    "total": 5,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T03",
+   "kind": "passage",
+   "src": "en",
+   "tgt": "hi",
+   "domain": "billing",
+   "source": "The service charge is INR 12500. Apply the 7.5% discount to the service subtotal, not to the tax amount. The quotation is valid until 31 January 2027. Do not change the agreed service frequency.",
+   "baselineMs": [
+    3462.063599999994
+   ],
+   "customMs": [
+    4314.356599999999
+   ],
+   "baseline": "सेवा शुल्क 12500 रुपये है। सेवा उप-राशि पर 7.5 प्रतिशत की छूट लागू करें, न कि कर राशि पर। उद्धरण 31 जनवरी 2027 तक वैध है। सहमत सेवा आवृत्ति को न बदलें।",
+   "custom": "सेवा बिलिंग शुल्क 12500 रुपये है। सेवा उप-राशि पर 7.5 प्रतिशत की छूट लागू करें, न कि कर राशि पर। उद्धरण 31 जनवरी 2027 तक वैध है। सहमत सेवा आवृत्ति को न बदलें।",
+   "warnings": [],
+   "retries": 0,
+   "terms": [
+    "charge"
+   ],
+   "baselineChecks": {
+    "total": 5,
+    "failed": 0
+   },
+   "customChecks": {
+    "total": 5,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T04",
+   "kind": "passage",
+   "src": "en",
+   "tgt": "hi",
+   "domain": "solar",
+   "source": "The string is damaged. Inspect it before continuing.",
+   "baselineMs": [
+    1134.875800000038
+   ],
+   "customMs": [
+    2059.0518000000156
+   ],
+   "baseline": "तार क्षतिग्रस्त हो गया है। आगे बढ़ने से पहले इसका निरीक्षण करें।",
+   "custom": "सौर पैनलों की श्रृंखला क्षतिग्रस्त हो गई है। आगे बढ़ने से पहले इसका निरीक्षण करें।",
+   "warnings": [],
+   "retries": 0,
+   "terms": [
+    "string"
+   ],
+   "baselineChecks": {
+    "total": 0,
+    "failed": 0
+   },
+   "customChecks": {
+    "total": 0,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T05",
+   "kind": "passage",
+   "src": "en",
+   "tgt": "hi",
+   "domain": "general",
+   "source": "If the delivery arrives after 4:30 PM, leave the sealed package with reception. Do not open it before the recipient confirms. The recipient will collect it the next morning.",
+   "baselineMs": [
+    3316.883299999987
+   ],
+   "customMs": [
+    5221.758600000001
+   ],
+   "baseline": "यदि डिलीवरी शाम 4.30 बजे के बाद आती है, तो सीलबंद पैकेज को स्वागत के साथ छोड़ दें। प्राप्तकर्ता की पुष्टि होने से पहले इसे न खोलें। प्राप्तकर्ता अगली सुबह इसे एकत्र करेगा।",
+   "custom": "यदि डिलीवरी 4:30 PM के बाद आती है, तो मुहरबंद पैकेज को स्वागत के साथ छोड़ दें। प्राप्तकर्ता की पुष्टि होने से पहले इसे न खोलें। प्राप्तकर्ता अगली सुबह इसे एकत्र करेगा।",
+   "warnings": [],
+   "retries": 1,
+   "terms": [],
+   "baselineChecks": {
+    "total": 2,
+    "failed": 1
+   },
+   "customChecks": {
+    "total": 2,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T01",
+   "kind": "short",
+   "src": "hi",
+   "tgt": "en",
+   "domain": "solar",
+   "source": "इन्वर्टर INV-03 से आज बिजली का उत्पादन 20% क्यों घटा?",
+   "baselineMs": [
+    881.3328999999794,
+    893.8252999999677,
+    868.5190999999759
+   ],
+   "customMs": [
+    913.6312000000034,
+    939.5460999999777,
+    872.3096000000369
+   ],
+   "baseline": "Why did the inverter INV-03 reduce power generation by 20 percent today?",
+   "custom": "Why did the inverter INV-03 reduce power generation by 20 percent today?",
+   "warnings": [],
+   "retries": 0,
+   "terms": [],
+   "baselineChecks": {
+    "total": 2,
+    "failed": 0
+   },
+   "customChecks": {
+    "total": 2,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T02",
+   "kind": "short",
+   "src": "hi",
+   "tgt": "en",
+   "domain": "battery",
+   "source": "इंसुलेशन की खराबी दूर होने तक उपकरण को दोबारा चालू न करें।",
+   "baselineMs": [
+    932.9130000000005,
+    969.8389000000316,
+    904.1251000000047
+   ],
+   "customMs": [
+    891.314000000013,
+    866.2630999999819,
+    884.5373000000254
+   ],
+   "baseline": "Do not restart the device until the insulation malfunction is removed.",
+   "custom": "Do not restart the device until the insulation malfunction is removed.",
+   "warnings": [],
+   "retries": 0,
+   "terms": [],
+   "baselineChecks": {
+    "total": 1,
+    "failed": 0
+   },
+   "customChecks": {
+    "total": 1,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T03",
+   "kind": "short",
+   "src": "hi",
+   "tgt": "en",
+   "domain": "billing",
+   "source": "सेवा शुल्क INR 12500 है।",
+   "baselineMs": [
+    500.6201000000001,
+    465.2530999999726,
+    549.7525000000023
+   ],
+   "customMs": [
+    464.3490999999922,
+    573.1509000000078,
+    582.4886999999871
+   ],
+   "baseline": "The service charge is INR 12500.",
+   "custom": "The service charge is INR 12500.",
+   "warnings": [],
+   "retries": 0,
+   "terms": [],
+   "baselineChecks": {
+    "total": 1,
+    "failed": 0
+   },
+   "customChecks": {
+    "total": 1,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T04",
+   "kind": "short",
+   "src": "hi",
+   "tgt": "en",
+   "domain": "solar",
+   "source": "सोलर स्ट्रिंग क्षतिग्रस्त है।",
+   "baselineMs": [
+    570.6211999999941,
+    491.71080000000075,
+    534.130199999956
+   ],
+   "customMs": [
+    582.445400000026,
+    549.4797999999719,
+    512.3804000000237
+   ],
+   "baseline": "The solar string is damaged.",
+   "custom": "The solar string is damaged.",
+   "warnings": [],
+   "retries": 0,
+   "terms": [],
+   "baselineChecks": {
+    "total": 0,
+    "failed": 0
+   },
+   "customChecks": {
+    "total": 0,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T05",
+   "kind": "short",
+   "src": "hi",
+   "tgt": "en",
+   "domain": "general",
+   "source": "प्राप्तकर्ता की पुष्टि से पहले उसे न खोलें।",
+   "baselineMs": [
+    749.7999999999884,
+    915.9714999999851,
+    819.4481999999844
+   ],
+   "customMs": [
+    772.4363000000012,
+    733.7592999999761,
+    761.9825999999885
+   ],
+   "baseline": "Don 't open the recipient before they are confirmed.",
+   "custom": "Don 't open the recipient before they are confirmed.",
+   "warnings": [
+    "Check negation \"न\": not found as expected in the translation of \"प्राप्तकर्ता की पुष्टि से पहले उसे न खोलें।\""
+   ],
+   "retries": 0,
+   "terms": [],
+   "baselineChecks": {
+    "total": 1,
+    "failed": 1
+   },
+   "customChecks": {
+    "total": 1,
+    "failed": 1
+   }
+  },
+  {
+   "id": "T01",
+   "kind": "passage",
+   "src": "hi",
+   "tgt": "en",
+   "domain": "solar",
+   "source": "इन्वर्टर INV-03 से आज बिजली का उत्पादन 20% क्यों घटा? संयंत्र ने अपेक्षा से 125.4 kWh कम ऊर्जा उत्पन्न की। जाँचें कि सोलर स्ट्रिंग में खराबी थी या इन्वर्टर ऑफलाइन था।",
+   "baselineMs": [
+    3165.422599999991
+   ],
+   "customMs": [
+    3666.0950000000303
+   ],
+   "baseline": "Why did the inverter INV-03 reduce power generation by 20 percent today? The plant generated 125. 4 kWh less energy than expected. Check if the solar string was malfunctioning or the inverter was offline.",
+   "custom": "Why did the inverter INV-03 reduce power generation by 20 percent today? The plant generated less energy than expected 125.4 kWh. Check if the solar string was malfunctioning or the inverter was offline.",
+   "warnings": [],
+   "retries": 0,
+   "terms": [],
+   "baselineChecks": {
+    "total": 3,
+    "failed": 1
+   },
+   "customChecks": {
+    "total": 3,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T02",
+   "kind": "passage",
+   "src": "hi",
+   "tgt": "en",
+   "domain": "battery",
+   "source": "बैटरी का SOC 85% से घटकर 20% हो गया। ग्रिड में बिजली निर्यात करते समय मीटर ने -2.5 kW दिखाया। अलार्म 039 अभी भी सक्रिय है। इंसुलेशन की खराबी दूर होने तक उपकरण को दोबारा चालू न करें।",
+   "baselineMs": [
+    3595.296000000031
+   ],
+   "customMs": [
+    3856.1608000000124
+   ],
+   "baseline": "The battery's SOC dropped from 85 percent to 20 percent. The meter showed -2.5 kW when exporting power to the grid. Alarm 039 is still active. Do not restart the device until the insulation malfunction is removed.",
+   "custom": "The battery's SOC dropped from 85 percent to 20 percent. The meter showed -2.5 kW when exporting power to the grid. Alarm 039 is still active. Do not restart the device until the insulation malfunction is removed.",
+   "warnings": [],
+   "retries": 0,
+   "terms": [],
+   "baselineChecks": {
+    "total": 5,
+    "failed": 0
+   },
+   "customChecks": {
+    "total": 5,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T03",
+   "kind": "passage",
+   "src": "hi",
+   "tgt": "en",
+   "domain": "billing",
+   "source": "सेवा शुल्क INR 12500 है। 7.5% की छूट सेवा के उप-योग पर लागू करें, कर की राशि पर नहीं। कोटेशन 31 January 2027 तक मान्य है। तय की गई सेवा आवृत्ति न बदलें।",
+   "baselineMs": [
+    3683.847599999979
+   ],
+   "customMs": [
+    5589.414299999946
+   ],
+   "baseline": "The service charge is INR 12500. Apply the 7. 5% discount to the service's sub-sum, not the tax amount. The quotation is valid until 31 January 2027. Do not change the service frequency that was set.",
+   "custom": "The service charge is INR 12500. Apply the rebate of 7.5% \\ to the sub-sum of the service, not the amount of the tax. The quotation is valid until 31 January 2027. Do not change the service frequency that was set.",
+   "warnings": [],
+   "retries": 1,
+   "terms": [],
+   "baselineChecks": {
+    "total": 5,
+    "failed": 1
+   },
+   "customChecks": {
+    "total": 5,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T04",
+   "kind": "passage",
+   "src": "hi",
+   "tgt": "en",
+   "domain": "solar",
+   "source": "सोलर स्ट्रिंग क्षतिग्रस्त है। आगे बढ़ने से पहले उसकी जाँच करें।",
+   "baselineMs": [
+    1022.1909000000451
+   ],
+   "customMs": [
+    857.8473000000231
+   ],
+   "baseline": "The solar string is damaged. Check it before you proceed.",
+   "custom": "The solar string is damaged. Check it before you proceed.",
+   "warnings": [],
+   "retries": 0,
+   "terms": [],
+   "baselineChecks": {
+    "total": 0,
+    "failed": 0
+   },
+   "customChecks": {
+    "total": 0,
+    "failed": 0
+   }
+  },
+  {
+   "id": "T05",
+   "kind": "passage",
+   "src": "hi",
+   "tgt": "en",
+   "domain": "general",
+   "source": "यदि डिलीवरी 4:30 PM के बाद पहुँचे, तो सीलबंद पैकेट रिसेप्शन पर छोड़ दें। प्राप्तकर्ता की पुष्टि से पहले उसे न खोलें। प्राप्तकर्ता अगली सुबह उसे ले जाएगा।",
+   "baselineMs": [
+    2419.4013999999734
+   ],
+   "customMs": [
+    4384.584499999997
+   ],
+   "baseline": "If delivery arrives after 4: 30 p.m., leave the sealed packet at the reception. Don 't open the recipient before they are confirmed. The recipient will take it the next morning.",
+   "custom": "If delivery arrives after 4:30 ⁄ 2 PM, leave the sealed packet at reception. Don 't open the recipient before they are confirmed. The recipient will take it the next morning.",
+   "warnings": [
+    "Check negation \"न\": not found as expected in the translation of \"प्राप्तकर्ता की पुष्टि से पहले उसे न खोलें।\""
+   ],
+   "retries": 1,
+   "terms": [],
+   "baselineChecks": {
+    "total": 2,
+    "failed": 2
+   },
+   "customChecks": {
+    "total": 2,
+    "failed": 1
+   }
+  }
+ ],
+ "contrast": [
+  {
+   "tgt": "ml",
+   "label": "solar",
+   "text": "സോളാർ പാനലുകളുടെ പരമ്പരയ്ക്ക് കേടുപാടുകൾ സംഭവിച്ചു. തുടരുന്നതിന് മുമ്പ് അത് പരിശോധിക്കുക."
+  },
+  {
+   "tgt": "ml",
+   "label": "general",
+   "text": "ചരടിന് കേടുപാടുകൾ സംഭവിച്ചിട്ടുണ്ട്. തുടരുന്നതിന് മുമ്പ് അത് പരിശോധിക്കുക."
+  },
+  {
+   "tgt": "ml",
+   "label": "context off",
+   "text": "ചരടിന് കേടുപാടുകൾ സംഭവിച്ചിട്ടുണ്ട്. തുടരുന്നതിന് മുമ്പ് അത് പരിശോധിക്കുക."
+  },
+  {
+   "tgt": "hi",
+   "label": "solar",
+   "text": "सौर पैनलों की श्रृंखला क्षतिग्रस्त हो गई है। आगे बढ़ने से पहले इसका निरीक्षण करें।"
+  },
+  {
+   "tgt": "hi",
+   "label": "general",
+   "text": "तार क्षतिग्रस्त हो गया है। आगे बढ़ने से पहले इसका निरीक्षण करें।"
+  },
+  {
+   "tgt": "hi",
+   "label": "context off",
+   "text": "तार क्षतिग्रस्त हो गया है। आगे बढ़ने से पहले इसका निरीक्षण करें।"
+  }
+ ]
+}

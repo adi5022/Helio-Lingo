@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import { splitSentences, postprocess, preprocess } from '../src/text.js';
+import { extract, verify } from '../src/speclock.js';
+assert.equal(splitSentences('Use approx. 4 A. Then stop.\nDone').length, 3);
+assert.equal(postprocess('निर्यात < ID1 Â Â kWh', 'en', ['125.4']).text, 'निर्यात 125.4 kWh');
+assert.equal(postprocess('<ID1kWh', 'hi', ['125.4']).text, '125.4 kWh');
+assert.equal(preprocess('Grid export was 125.4 kWh.', 'en').text, 'Grid export was <ID1> kWh .');
+const bad = verify(extract('Do not exceed 230 V on MC4.', 'en'), 'Do not exceed 230 V on MC4.', '320 A MC5', 'hi');
+assert.ok(bad.every((c) => !c.ok));
+console.log('unit ok');

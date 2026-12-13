@@ -1,0 +1,10 @@
+{
+  "domain": "billing",
+  "rules": [
+    {
+      "term": "charge",
+      "match": "\\b(extra|additional|service|monthly|fixed|late) charge(s?)\\b",
+      "replace": "$1 billing fee$2"
+    }
+  ]
+}

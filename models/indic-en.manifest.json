@@ -1,0 +1,122 @@
+{
+  "repo": "hari31416/indictrans2-indic-en-dist-200M-ONNX-int8",
+  "revision": "a7ecdc0ba73148c6e1d051ca372332471d8aff4f",
+  "license": "MIT",
+  "files": [
+    {
+      "name": ".gitattributes",
+      "size": 1910,
+      "sha256": "d4daf7d3a1a0a879235604b9467e4fd849fd46e41fe2ad88c983667e2adf4f06",
+      "verified": "git-blob-sha1"
+    },
+    {
+      "name": "README.md",
+      "size": 6788,
+      "sha256": "99bb2de620785621f2d9e5cc5b940244e14d9de99c1d96d6f41a86a0c762e44b",
+      "verified": "git-blob-sha1"
+    },
+    {
+      "name": "config.json",
+      "size": 1370,
+      "sha256": "7268e8cc0fb12d2791d5380595eb44039d03a2066c995f99a1bcc9da8d1100a6",
+      "verified": "git-blob-sha1"
+    },
+    {
+      "name": "decoder_model.onnx",
+      "size": 1585382,
+      "sha256": "845cdbaf0ee97d3c8ddff249a2e2d6e475d7ae1781157fcc6d0d651405bb8dd6",
+      "verified": "lfs-sha256"
+    },
+    {
+      "name": "decoder_shared.onnx.data",
+      "size": 110052040,
+      "sha256": "abe939ce4d60bcbb9744790640188686c8af084083eb50d63bdbb7266a325d9a",
+      "verified": "lfs-sha256"
+    },
+    {
+      "name": "decoder_with_past_model.onnx",
+      "size": 1398395,
+      "sha256": "bcc818db56bc681fab2d50ca31b99dbcb5f82abbce4dccc92946edf5906fa86e",
+      "verified": "lfs-sha256"
+    },
+    {
+      "name": "dict.SRC.json",
+      "size": 3391208,
+      "sha256": "3d3b180702520742dec423a5a7f7b4e3dad399d69e40ca7df294a1567884bed5",
+      "verified": "git-blob-sha1"
+    },
+    {
+      "name": "dict.TGT.json",
+      "size": 644755,
+      "sha256": "13c3a162fe655dbe99c790a413675c5d0634cd771fadcefe8d407676a7d1a311",
+      "verified": "git-blob-sha1"
+    },
+    {
+      "name": "encoder_model.onnx",
+      "size": 831436,
+      "sha256": "79dd1c3d9f90f8bbd48effcc2d150616ac3a97525c8081481f14cd5095567ca6",
+      "verified": "lfs-sha256"
+    },
+    {
+      "name": "encoder_model.onnx.data",
+      "size": 120068096,
+      "sha256": "6c402df00dfc45a69607e0231e1e5fd884508b19ca664836c94dd61bfa1ba137",
+      "verified": "lfs-sha256"
+    },
+    {
+      "name": "generation_config.json",
+      "size": 163,
+      "sha256": "6c8b29ae72e680d5a2d9e849567f6f556d3f4e9bbd42434964a646f49b556972",
+      "verified": "git-blob-sha1"
+    },
+    {
+      "name": "model.SRC",
+      "size": 3256903,
+      "sha256": "ac9257c8e76b8b607705b959cc3d075656ea33032f7a974e467b8941df6e98d4",
+      "verified": "lfs-sha256"
+    },
+    {
+      "name": "model.TGT",
+      "size": 759425,
+      "sha256": "3cedc5cbcc740369b76201942a0f096fec7287fee039b55bdb956f301235b914",
+      "verified": "lfs-sha256"
+    },
+    {
+      "name": "tokenization_indictrans.py",
+      "size": 8044,
+      "sha256": "35396cf65b9fdc21379f8bc12cd658eec32fbe5de87a25fa5f4df190c5ffc4e3",
+      "verified": "git-blob-sha1"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "size": 1105,
+      "sha256": "b0c7ac8aeb57d54d079494ce726563cc37398e698086104bd06b5aa5b69a775d",
+      "verified": "git-blob-sha1"
+    },
+    {
+      "name": "tokenizer_meta.json",
+      "size": 70,
+      "sha256": "3e4a3e3131ae95cfd8a84d0de5ca1b00a06752fcebae44b3e641c909166d7d1d",
+      "verified": "git-blob-sha1"
+    },
+    {
+      "name": "tokenizer_src.json",
+      "size": 23876630,
+      "sha256": "d15ba1265a61b3b66122aab74e888442093a2c711f51b0f9896108661e1d346c",
+      "verified": "lfs-sha256"
+    },
+    {
+      "name": "tokenizer_tgt.json",
+      "size": 3899748,
+      "sha256": "053e948b03403ad9adc43a08e7e5c5d83854fffeddf1aae85e3ca82258698575",
+      "verified": "git-blob-sha1"
+    },
+    {
+      "name": "translate.py",
+      "size": 10723,
+      "sha256": "b57fcc732d77b8c0d66b0b87b4b85e8513996e81d418ca9a68bb7f3c3d55035b",
+      "verified": "git-blob-sha1"
+    }
+  ],
+  "total_bytes": 269794191
+}

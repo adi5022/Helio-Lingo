@@ -1,0 +1,29 @@
+# Model weights (manifests stay tracked)
+models/*
+!models/*.manifest.json
+node_modules/
+dist/
+dist-web/
+app/dist/
+app/public/engine/
+.expo/
+.cache/
+.metro-health-check*
+*.log
+*.tsbuildinfo
+*.part
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*.p8
+*.p12
+*.jks
+*.keystore
+*.mobileprovision
+# Organizer documents and terms
+*.pdf
+*.docx
+*[Tt]erms*
+.claude/

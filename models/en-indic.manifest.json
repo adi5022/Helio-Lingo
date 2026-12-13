@@ -1,0 +1,107 @@
+{
+  "repo": "hari31416/indictrans2-en-indic-dist-200M-ONNX-int8",
+  "revision": "1eaa43a3fb76f382f1b22c76e56f6ab4926ad68b",
+  "license": "MIT",
+  "files": [
+    {
+      "name": ".gitattributes",
+      "size": 2090,
+      "sha256": "0dde0ca4d808593019589a2056013026804462f9996195fc8cb5964172840667"
+    },
+    {
+      "name": "README.md",
+      "size": 8342,
+      "sha256": "026492b5e577c36de7f30ec0fbca5058934ff448cd85c3f17a6dc71f28af951d"
+    },
+    {
+      "name": "config.json",
+      "size": 1371,
+      "sha256": "1429519f3b36f8bab631ed632b328a3422c19c4225c825dcde27c545746f475e"
+    },
+    {
+      "name": "decoder_model.onnx",
+      "size": 2037502,
+      "sha256": "58c0fafb7ba0f343acba8643a386fab08143d49ef24472cefaecc87080f44e75"
+    },
+    {
+      "name": "decoder_shared.onnx.data",
+      "size": 203048944,
+      "sha256": "902314746ac629ae2ff584709c03eecdb0b3f7be4fb70ce0ff1bfbe66f14e574"
+    },
+    {
+      "name": "decoder_with_past_model.onnx",
+      "size": 1850479,
+      "sha256": "a2e9a87ff7563f5fc87fe8102188be37fb66771cf30970e649ca67be7f895497"
+    },
+    {
+      "name": "dict.SRC.json",
+      "size": 645314,
+      "sha256": "c6f65113581422c8777991d3770123c63447fe63dc5f3e8f4187eeff7553a689"
+    },
+    {
+      "name": "dict.TGT.json",
+      "size": 3390440,
+      "sha256": "f7817850c9e4b99c59fad57d0611c7720f1921f215e6f247cf25d52eff7f1146"
+    },
+    {
+      "name": "encoder_model.onnx",
+      "size": 831399,
+      "sha256": "87c3d6c6fbc48d9d7081927f3bd59915d5443a06cb63460e0d3705bae74de5a9"
+    },
+    {
+      "name": "encoder_model.onnx.data",
+      "size": 73791488,
+      "sha256": "71a4d119514411a3cb3f9d76d2d88d5c4eac7c8e907397d62d5b29e2468a0c16"
+    },
+    {
+      "name": "generation_config.json",
+      "size": 163,
+      "sha256": "6c8b29ae72e680d5a2d9e849567f6f556d3f4e9bbd42434964a646f49b556972"
+    },
+    {
+      "name": "model.SRC",
+      "size": 759425,
+      "sha256": "3cedc5cbcc740369b76201942a0f096fec7287fee039b55bdb956f301235b914"
+    },
+    {
+      "name": "model.TGT",
+      "size": 3256903,
+      "sha256": "ac9257c8e76b8b607705b959cc3d075656ea33032f7a974e467b8941df6e98d4"
+    },
+    {
+      "name": "special_tokens_map.json",
+      "size": 96,
+      "sha256": "9046da57c270c8e74d0f38832b4adce269c9d914ef21d2a0925e7772152dd793"
+    },
+    {
+      "name": "tokenization_indictrans.py",
+      "size": 8044,
+      "sha256": "35396cf65b9fdc21379f8bc12cd658eec32fbe5de87a25fa5f4df190c5ffc4e3"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "size": 1106,
+      "sha256": "283f76ffdd7e553ec7f108ad8eeb0124052db4bdadd924b3c291c591c8dd6625"
+    },
+    {
+      "name": "tokenizer_meta.json",
+      "size": 70,
+      "sha256": "9f18574a040d815695f98ac53e7d8ca18ae38b90a339eb59301690fccfc62437"
+    },
+    {
+      "name": "tokenizer_src.json",
+      "size": 3906621,
+      "sha256": "ac1930c411028ba3a7929f35bc7f62d2e5e837ca24150b661de4f4606469eeca"
+    },
+    {
+      "name": "tokenizer_tgt.json",
+      "size": 23869629,
+      "sha256": "51b05cd37636765e158146534d54452be558df32c6ab06ba4caeecdd0266a580"
+    },
+    {
+      "name": "translate.py",
+      "size": 10723,
+      "sha256": "b57fcc732d77b8c0d66b0b87b4b85e8513996e81d418ca9a68bb7f3c3d55035b"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "product": "Helio Lingo",
+  "independentInstallRemove": false,
+  "packs": [
+    {
+      "locale": "ml",
+      "version": "1.0.0",
+      "directions": [
+        "en-ml",
+        "ml-en"
+      ],
+      "manifest": "ml/manifest.json",
+      "dependencies": [
+        "en-indic",
+        "indic-en"
+      ]
+    },
+    {
+      "locale": "hi",
+      "version": "1.0.0",
+      "directions": [
+        "en-hi",
+        "hi-en"
+      ],
+      "manifest": "hi/manifest.json",
+      "dependencies": [
+        "en-indic",
+        "indic-en"
+      ]
+    }
+  ]
+}

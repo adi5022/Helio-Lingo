@@ -1,0 +1,45 @@
+{
+  "domain": "solar",
+  "rules": [
+    {
+      "term": "ground",
+      "match": "\\b(is|are|was|not|be) (?:properly )?(?:grounded|earthed)\\b",
+      "replace": "$1 connected to earthing"
+    },
+    {
+      "term": "string",
+      "match": "\\bstring(s?)\\b",
+      "replace": "series of solar panels"
+    },
+    {
+      "term": "panel",
+      "match": "(?<!solar |control |distribution )\\bpanel(s?)\\b(?! board)",
+      "replace": "solar panel$1"
+    },
+    {
+      "term": "plant",
+      "match": "(?<!power )\\bplant\\b(?= (?:stopped|is|was|has|tripped|shut|generated|produced|restarted))",
+      "replace": "power plant"
+    },
+    {
+      "term": "live",
+      "match": "\\blive (wires?|cables?|parts?|terminals?|conductors?)\\b",
+      "replace": "$1 carrying electricity"
+    },
+    {
+      "term": "load",
+      "match": "(?<!electrical )\\bload\\b(?= (?:is|was) (?:\\w+ )?(?:high|low))",
+      "replace": "electricity consumption"
+    },
+    {
+      "term": "load",
+      "match": "\\b(disconnect|remove|switch off|turn off) the load\\b",
+      "replace": "$1 the electrical load"
+    },
+    {
+      "term": "current",
+      "match": "\\bcurrent\\b(?= (?:is|was|exceeds|exceeded|limit|flow|rating))",
+      "replace": "electric current"
+    }
+  ]
+}

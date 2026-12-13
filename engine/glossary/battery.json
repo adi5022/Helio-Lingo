@@ -1,0 +1,25 @@
+{
+  "domain": "battery",
+  "rules": [
+    {
+      "term": "cell",
+      "match": "(?<!battery )\\bcell(s?)\\b(?! phone)",
+      "replace": "battery cell$1"
+    },
+    {
+      "term": "charge",
+      "match": "(?<!battery )\\bcharge\\b(?= (?:level|cycle))",
+      "replace": "battery charge"
+    },
+    {
+      "term": "current",
+      "match": "\\bcurrent\\b(?= (?:is|was|exceeds|exceeded|limit|flow|rating))",
+      "replace": "electric current"
+    },
+    {
+      "term": "load",
+      "match": "\\b(disconnect|remove|switch off|turn off) the load\\b",
+      "replace": "$1 the electrical load"
+    }
+  ]
+}

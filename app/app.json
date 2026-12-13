@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Helio Lingo",
+    "slug": "solar-translate",
+    "version": "0.1.0",
+    "userInterfaceStyle": "light",
+    "platforms": ["web", "android", "ios"],
+    "web": { "bundler": "metro", "output": "single" },
+    "plugins": ["expo-sharing", "expo-status-bar"]
+  }
+}

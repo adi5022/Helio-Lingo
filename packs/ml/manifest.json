@@ -1,0 +1,178 @@
+{
+  "product": "Helio Lingo",
+  "locale": "ml",
+  "name": "Malayalam",
+  "version": "1.0.0",
+  "directions": [
+    "en-ml",
+    "ml-en"
+  ],
+  "independentInstallRemove": false,
+  "status": "Descriptive manifest only. The app does not read it; install, activate and remove of individual packs is not implemented.",
+  "runtime": {
+    "onnxruntime-web": "1.31.1",
+    "@huggingface/tokenizers": "0.2.0"
+  },
+  "engineGlossaries": [
+    {
+      "path": "engine/glossary/general.json",
+      "bytes": 41,
+      "sha256": "12904718948abdc6c484f4752150562bcab083a97ac1ce102055560e00ab2d32"
+    },
+    {
+      "path": "engine/glossary/solar.json",
+      "bytes": 1260,
+      "sha256": "6582dfbed4fa15d85b3599d8ace91a6c21947c386656865cdc386808eb037970"
+    },
+    {
+      "path": "engine/glossary/battery.json",
+      "bytes": 609,
+      "sha256": "98e9c7ff9fab47ad5a4e51b2dccf8c6eff3fffa0e0408965a70e5062b4b0f83b"
+    },
+    {
+      "path": "engine/glossary/service.json",
+      "bytes": 534,
+      "sha256": "04a7c10ad3dd3c7e5d5affa8dd760ee94c258a260fb2a129e0ce9595efd7d458"
+    },
+    {
+      "path": "engine/glossary/billing.json",
+      "bytes": 197,
+      "sha256": "a2c3b03428cee6e8344c6d807c8b76c78241dea55910b370156b1a67164c58b4"
+    }
+  ],
+  "engineGlossaryNote": "English-side source rewrites, shared by both packs.",
+  "resources": [
+    {
+      "role": "categories",
+      "path": "packs/ml/categories.json",
+      "bytes": 296,
+      "sha256": "77c645892ccf823e6e05b02165d30d652e17cf99dab3e7f5c19645aedbce2210",
+      "source": "unmodified organizer starter-kit seed"
+    },
+    {
+      "role": "glossary",
+      "path": "packs/ml/glossary.json",
+      "bytes": 8607,
+      "sha256": "b1a9bf30826e98a8c75ab325e0f20a833b157de34ad17c5d9faf8a1acbaa85da",
+      "source": "unmodified organizer starter-kit seed"
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "en-indic",
+      "shared": true,
+      "repo": "hari31416/indictrans2-en-indic-dist-200M-ONNX-int8",
+      "revision": "1eaa43a3fb76f382f1b22c76e56f6ab4926ad68b",
+      "license": "MIT",
+      "totalBytes": 309336132,
+      "files": [
+        {
+          "role": "model",
+          "path": "models/en-indic/decoder_model.onnx",
+          "bytes": 2037502,
+          "sha256": "58c0fafb7ba0f343acba8643a386fab08143d49ef24472cefaecc87080f44e75"
+        },
+        {
+          "role": "model",
+          "path": "models/en-indic/decoder_shared.onnx.data",
+          "bytes": 203048944,
+          "sha256": "902314746ac629ae2ff584709c03eecdb0b3f7be4fb70ce0ff1bfbe66f14e574"
+        },
+        {
+          "role": "model",
+          "path": "models/en-indic/decoder_with_past_model.onnx",
+          "bytes": 1850479,
+          "sha256": "a2e9a87ff7563f5fc87fe8102188be37fb66771cf30970e649ca67be7f895497"
+        },
+        {
+          "role": "model",
+          "path": "models/en-indic/encoder_model.onnx",
+          "bytes": 831399,
+          "sha256": "87c3d6c6fbc48d9d7081927f3bd59915d5443a06cb63460e0d3705bae74de5a9"
+        },
+        {
+          "role": "model",
+          "path": "models/en-indic/encoder_model.onnx.data",
+          "bytes": 73791488,
+          "sha256": "71a4d119514411a3cb3f9d76d2d88d5c4eac7c8e907397d62d5b29e2468a0c16"
+        },
+        {
+          "role": "tokenizer",
+          "path": "models/en-indic/tokenizer_meta.json",
+          "bytes": 70,
+          "sha256": "9f18574a040d815695f98ac53e7d8ca18ae38b90a339eb59301690fccfc62437"
+        },
+        {
+          "role": "tokenizer",
+          "path": "models/en-indic/tokenizer_src.json",
+          "bytes": 3906621,
+          "sha256": "ac1930c411028ba3a7929f35bc7f62d2e5e837ca24150b661de4f4606469eeca"
+        },
+        {
+          "role": "tokenizer",
+          "path": "models/en-indic/tokenizer_tgt.json",
+          "bytes": 23869629,
+          "sha256": "51b05cd37636765e158146534d54452be558df32c6ab06ba4caeecdd0266a580"
+        }
+      ]
+    },
+    {
+      "id": "indic-en",
+      "shared": true,
+      "repo": "hari31416/indictrans2-indic-en-dist-200M-ONNX-int8",
+      "revision": "a7ecdc0ba73148c6e1d051ca372332471d8aff4f",
+      "license": "MIT",
+      "totalBytes": 261711797,
+      "files": [
+        {
+          "role": "model",
+          "path": "models/indic-en/decoder_model.onnx",
+          "bytes": 1585382,
+          "sha256": "845cdbaf0ee97d3c8ddff249a2e2d6e475d7ae1781157fcc6d0d651405bb8dd6"
+        },
+        {
+          "role": "model",
+          "path": "models/indic-en/decoder_shared.onnx.data",
+          "bytes": 110052040,
+          "sha256": "abe939ce4d60bcbb9744790640188686c8af084083eb50d63bdbb7266a325d9a"
+        },
+        {
+          "role": "model",
+          "path": "models/indic-en/decoder_with_past_model.onnx",
+          "bytes": 1398395,
+          "sha256": "bcc818db56bc681fab2d50ca31b99dbcb5f82abbce4dccc92946edf5906fa86e"
+        },
+        {
+          "role": "model",
+          "path": "models/indic-en/encoder_model.onnx",
+          "bytes": 831436,
+          "sha256": "79dd1c3d9f90f8bbd48effcc2d150616ac3a97525c8081481f14cd5095567ca6"
+        },
+        {
+          "role": "model",
+          "path": "models/indic-en/encoder_model.onnx.data",
+          "bytes": 120068096,
+          "sha256": "6c402df00dfc45a69607e0231e1e5fd884508b19ca664836c94dd61bfa1ba137"
+        },
+        {
+          "role": "tokenizer",
+          "path": "models/indic-en/tokenizer_meta.json",
+          "bytes": 70,
+          "sha256": "3e4a3e3131ae95cfd8a84d0de5ca1b00a06752fcebae44b3e641c909166d7d1d"
+        },
+        {
+          "role": "tokenizer",
+          "path": "models/indic-en/tokenizer_src.json",
+          "bytes": 23876630,
+          "sha256": "d15ba1265a61b3b66122aab74e888442093a2c711f51b0f9896108661e1d346c"
+        },
+        {
+          "role": "tokenizer",
+          "path": "models/indic-en/tokenizer_tgt.json",
+          "bytes": 3899748,
+          "sha256": "053e948b03403ad9adc43a08e7e5c5d83854fffeddf1aae85e3ca82258698575"
+        }
+      ]
+    }
+  ]
+}
